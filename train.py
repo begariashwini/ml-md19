@@ -1,5 +1,5 @@
 #STEP 1:import libraries
-import pandas a pd
+import pandas as pd
 import joblib
 from sklearn.datasets import load_breast_cancer
 from sklearn.model_selection imort train_test_split,GridSearchCV
@@ -55,26 +55,26 @@ models = {
 #STEP 5:Define hyperparameter grids
 param_grids={
   "Logistic Regression":{
-    "model__c":[0.1,1,10],
-    "model__solver":["liblinear"]
+    "model__c": [0.1,1,10],
+    "model__solver": ["liblinear"]
   },
   "KNN":{
-    "model__n_neighbors":[3,5,7,9],
-    "model__eights":["uniform","distance"]
+    "model__n_neighbors": [3,5,7,9],
+    "model__eights": ["uniform","distance"]
   },
   "Decision Tree":{
-    "model__max_depth":[None,3,5,10],
-    "model__min_samples_split":[2,5,10]
+    "model__max_depth": [None,3,5,10],
+    "model__min_samples_split": [2,5,10]
   },
   "Random Forest":{
-    "model__n_estimators":[100,200],
-    "model__max_depth":[None,5,10],
-    "model__min_samples_split":[2,5]
+    "model__n_estimators": [100,200],
+    "model__max_depth": [None,5,10],
+    "model__min_samples_split": [2,5]
   },
   "SVM":{
-    "model__c";[0.1,1,10],
-"model__kernel":["linear","rbg"],
-"model__gamma":["scale","auto"]
+    "model__c": [0.1,1,10],
+"model__kernel": ["linear","rbg"],
+"model__gamma": ["scale","auto"]
 }
 }
 #STEP 6:Run GridSearchCV for every algorithm
