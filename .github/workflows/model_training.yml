@@ -14,7 +14,7 @@ jobs:
       run: |
        echo "Current directory:"
        pwd
-       echo"Respository files:"
+       echo "Respository files:"
        |s -|a
        echo"Searchimg for test_model.py:"
        find .-name "test_model.py"
