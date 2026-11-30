@@ -16,8 +16,8 @@ jobs:
        pwd
        echo "Respository files:"
        ls -la
-       echo"Searchimg for test_model.py:"
-       find .-name "test_model.py"
+       echo "Searching for test_model.py:"
+       find . -name "test_model.py"
     - name: Checking Respository Code
       uses: actions/checkout@v4
     - name: Set up Python
